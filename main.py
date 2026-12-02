@@ -1,4 +1,5 @@
 """Command-line interface for the Expense Tracker."""
+import json
 from pathlib import Path
 from datetime import date
 from expense import Expense
@@ -113,5 +114,4 @@ def export_data(manager):
         print(f"Export failed: {exc}")
 
 if __name__ == "__main__":
-    import json
     main()
