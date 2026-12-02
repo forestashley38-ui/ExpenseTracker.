@@ -1,3 +1,4 @@
+
 # Python Expense Tracker
 
 A multi-module command-line application for recording, viewing, filtering, saving, opening, and exporting personal expenses.
@@ -9,6 +10,7 @@ A multi-module command-line application for recording, viewing, filtering, savin
 - Save records to JSON and open existing JSON expense files.
 - Export records to CSV (UTF-8 with BOM) for Microsoft Excel.
 - Input validation and clear error messages.
+- Automated unit tests for expense creation, validation, filtering, storage, and CSV export.
 
 ## Requirements
 - Python 3.9 or newer
@@ -29,6 +31,13 @@ Expense files contain a JSON list. Each item has `expense_date` (YYYY-MM-DD), `c
 ## CSV export
 Choose menu option 6. The default output is `exports/expenses.csv`, which can be opened in Microsoft Excel.
 
+## Run automated tests
+Run the following command from the project folder:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ## Project modules
 - `main.py`: command-line menu and user interaction
 - `expense.py`: expense model and validation
@@ -36,6 +45,7 @@ Choose menu option 6. The default output is `exports/expenses.csv`, which can be
 - `file_handler.py`: JSON loading and saving
 - `filters.py`: date and category filtering
 - `exporter.py`: CSV export
+- `tests/`: automated unit tests
 
 ## Development history
-The Git repository contains staged development commits for the project. Each commit represents a focused implementation step.
+The Git repository records the development and improvement of the Expense Tracker through focused commits.
